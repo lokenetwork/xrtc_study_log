@@ -1,0 +1,49 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.7 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.7">
+  <diagram id="c44jjP_b9QoQ0A51Cd51" name="第 1 页">
+    <mxGraphModel dx="5008" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-2" value="IceTransportChannel::&lt;div&gt;gathering_candidate()&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="-1654" y="160" width="174" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-3" value="&lt;div&gt;IceTransportChannel::&lt;br&gt;&lt;/div&gt;signal_candidate_allocate_done()" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-1440" y="160" width="224" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-4" value="IceAgent::&lt;div&gt;on_candidate_allocate_done()&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="-1180" y="160" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="YUho_Ljacv4c0q9fyf0P-6" target="YUho_Ljacv4c0q9fyf0P-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-6" value="IceAgent::&lt;div&gt;signal_candidate_allocate_done()&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-930" y="160" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="YUho_Ljacv4c0q9fyf0P-7" target="YUho_Ljacv4c0q9fyf0P-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-7" value="TransportController::&lt;div&gt;on_candidate_allocate_done()&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="-660" y="160" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="YUho_Ljacv4c0q9fyf0P-9" target="YUho_Ljacv4c0q9fyf0P-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-9" value="TransportController::&lt;div&gt;signal_candidate_allocate_done()&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-413" y="160" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-11" value="PeerConnection::&lt;div&gt;on_candidate_allocate_done()&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="-140" y="160" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="YUho_Ljacv4c0q9fyf0P-2" target="YUho_Ljacv4c0q9fyf0P-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.005;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="YUho_Ljacv4c0q9fyf0P-3" target="YUho_Ljacv4c0q9fyf0P-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YUho_Ljacv4c0q9fyf0P-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.004;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="YUho_Ljacv4c0q9fyf0P-4" target="YUho_Ljacv4c0q9fyf0P-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
